@@ -21,6 +21,7 @@ import re
 KEYWORDS = {'VAR', 'DISPLAY', 'CHECK', 'START', 'STOP', 'OTHERWISE', 'REPEAT'}
 
 TOKEN_PATTERNS = [
+    ('COMMENT',    r'#.*'),   # <-- added line (handles comments)
     ('NUMBER',     r'\d+(\.\d+)?'),
     ('OPERATOR',   r'<=|>=|==|!=|[+\-*/=<>]'),
     ('SYMBOL',     r'[()]'),
@@ -50,7 +51,7 @@ def tokenize(source: str) -> list:
     for mo in MASTER_RE.finditer(source):
         kind  = mo.lastgroup
         value = mo.group()
-        if kind == 'SKIP':
+        if kind == 'SKIP' or kind=='COMMENT':
             continue
         elif kind == 'NEWLINE':
             line_num += 1

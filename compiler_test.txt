@@ -1,3 +1,4 @@
+#Example EduLang Program
 VAR a = 5
 VAR b = 10
 VAR c = a + b * 2
