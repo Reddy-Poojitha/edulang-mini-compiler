@@ -1,0 +1,26 @@
+VAR a = 5
+VAR b = 10
+VAR c = a + b * 2
+DISPLAY c
+
+VAR i = 0
+VAR sum = 0
+
+REPEAT i < 3
+START
+VAR i = i + 1
+VAR sum = sum + i
+STOP
+
+DISPLAY sum
+
+CHECK a < b
+START
+VAR diff = b - a
+DISPLAY diff
+STOP
+OTHERWISE
+START
+VAR diff = a - b
+DISPLAY diff
+STOP
