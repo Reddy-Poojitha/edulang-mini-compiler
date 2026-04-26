@@ -331,8 +331,8 @@ DISPLAY sum
 ### Output
 <img src="images/output_1.jpeg" width="600">
 <img src="images/output_2.jpeg" width="600">
-<img src="images/output_3.jpeg" width="600">
-<img src="images/output_4.jpeg" width="600">
+<img src="images/output_3.jpeg" width="500">
+<img src="images/output_4.jpeg" width="550">
 
 
 
@@ -343,6 +343,7 @@ DISPLAY sum
 VAR marks = 65
 
 DISPLAY marks
+
 DISPLAY grade
 
 ### Output
