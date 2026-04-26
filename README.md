@@ -316,21 +316,37 @@ FINAL MEMORY STATE
 ## Example Execution
 
 ### Input
+VAR i = 0
+VAR sum = 0
 
+REPEAT i < 5
+START
+VAR i = i + 1
+VAR sum = sum + i
+STOP
 
-VAR a = 5
-VAR b = 10
-VAR c = a + b * 2
-DISPLAY c
+DISPLAY sum
 
 
 ### Output
+<img src="images/output_1.jpeg" width="600">
+<img src="images/output_2.jpeg" width="600">
+<img src="images/output_3.jpeg" width="600">
+<img src="images/output_4.jpeg" width="600">
 
-
-25
 
 
 ---
+### Input 
+# Student Result with Error
+
+VAR marks = 65
+
+DISPLAY marks
+DISPLAY grade
+
+### Output
+<img src="images/output_5.jpeg" width="600">
 
 ## Project Structure
 
