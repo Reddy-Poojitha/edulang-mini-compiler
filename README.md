@@ -102,14 +102,23 @@ DISPLAY z
 
 
 CHECK x < y
+
 START
+
 VAR z = x + y
+
 DISPLAY z
+
 STOP
+
 OTHERWISE
+
 START
+
 VAR z = x - y
+
 DISPLAY z
+
 STOP
 
 
@@ -117,8 +126,11 @@ STOP
 
 
 REPEAT x < 5
+
 START
+
 VAR x = x + 1
+
 STOP
 
 
@@ -177,7 +189,9 @@ Converted to:
 
 
 t1 = b * 2
+
 t2 = a + t1
+
 c = t2
 
 
@@ -203,6 +217,7 @@ VAR x = 8
 
 
 t1 = 5
+
 x = t1
 
 
@@ -271,8 +286,11 @@ Example:
 
 
 VAR a = 5
+
 VAR b = 10
+
 VAR c = a + b * 2
+
 DISPLAY c
 
 
@@ -317,12 +335,17 @@ FINAL MEMORY STATE
 
 ### Input
 VAR i = 0
+
 VAR sum = 0
 
 REPEAT i < 5
+
 START
+
 VAR i = i + 1
+
 VAR sum = sum + i
+
 STOP
 
 DISPLAY sum
